@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=180&section=header&text=Armaan%20Manwatkar&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&fontFamily=Inter" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=220&section=header&text=Hi,%20I%27m%20Armaan%20Manwatkar&fontSize=42&fontFamily=monospace&fontColor=00d4ff&stroke=00d4ff&strokeWidth=1&animation=twinkling&fontAlignY=35&desc=AI,%20Robotics%20and%20IIOT%20Enthusiast&descSize=20&descAlignY=55" width="100%" alt="Header Wave" />
 </div>
 
 <div align="center">
@@ -15,28 +15,29 @@
 
 ### 🚀 About Me
 
-<p align="center">
-  <img align="right" src="https://raw.githubusercontent.com/Anmol-Baranwal/Anmol-Baranwal/master/media/coding.gif" width="340px" alt="Coding Animation">
-</p>
-
-- 🔭 **Currently working on:** Advanced Robotics Systems & Automated Pipelines.
-- 🤝 **Looking for help with:** Industrial Internet of Things (IIOT) architecture and sensor integrations.
-- 🌱 **Currently learning:** Cutting-edge AI models, autonomous robotics navigation, and deep neural networks.
-- 💬 **Ask me about:** Artificial Intelligence, Deep Learning, Predictive Modeling, and Python development.
-- 🎯 **Goal:** Bridging the gap between software intelligence and physical hardware automation.
-
-<br clear="right"/>
+<table align="center" style="border: none; background: transparent;">
+  <tr>
+    <td width="60%" style="border: none; vertical-align: middle;">
+      <ul>
+        <li>🔭 <b>Currently working on:</b> Advanced Robotics Systems & Automated Pipelines.</li>
+        <li>🤝 <b>Looking for help with:</b> Industrial Internet of Things (IIOT) architecture and sensor integrations.</li>
+        <li>🌱 <b>Currently learning:</b> Cutting-edge AI models, autonomous robotics navigation, and deep neural networks.</li>
+        <li>💬 <b>Ask me about:</b> Artificial Intelligence, Deep Learning, Predictive Modeling, and Python development.</li>
+        <li>🎯 <b>Goal:</b> Bridging the gap between software intelligence and physical hardware automation.</li>
+      </ul>
+    </td>
+    <td width="40%" align="center" style="border: none; vertical-align: middle;">
+      <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="Coding Animation">
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🐍 GitHub Contribution Snake Game
+### 🟩 GitHub Contribution Calendar
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Armaan-30/Armaan-30/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Armaan-30/Armaan-30/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Armaan-30/Armaan-30/output/github-contribution-grid-snake-dark.svg">
-  </picture>
+  <img src="https://ghchart.rshah.org/3b82f6/Armaan-30" width="100%" alt="Armaan's Contribution Graph" />
 </div>
 
 ---
@@ -102,5 +103,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,20,11,6&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=100&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
 </div>
