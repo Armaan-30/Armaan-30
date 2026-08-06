@@ -14,9 +14,10 @@
 ---
 
 ### 🚀 About Me
-<table align="center">
-<tr>
-<td width="50%">
+
+<p align="center">
+  <img align="right" src="https://raw.githubusercontent.com/Anmol-Baranwal/Anmol-Baranwal/master/media/coding.gif" width="340px" alt="Coding Animation">
+</p>
 
 - 🔭 **Currently working on:** Advanced Robotics Systems & Automated Pipelines.
 - 🤝 **Looking for help with:** Industrial Internet of Things (IIOT) architecture and sensor integrations.
@@ -24,12 +25,19 @@
 - 💬 **Ask me about:** Artificial Intelligence, Deep Learning, Predictive Modeling, and Python development.
 - 🎯 **Goal:** Bridging the gap between software intelligence and physical hardware automation.
 
-</td>
-<td width="50%" align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="280px" alt="Coding Animation">
-</td>
-</tr>
-</table>
+<br clear="right"/>
+
+---
+
+### 🐍 GitHub Contribution Snake Game
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Armaan-30/Armaan-30/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Armaan-30/Armaan-30/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Armaan-30/Armaan-30/output/github-contribution-grid-snake-dark.svg">
+  </picture>
+</div>
 
 ---
 
